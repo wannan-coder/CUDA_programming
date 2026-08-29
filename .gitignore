@@ -1,0 +1,38 @@
+# Build artifacts
+build/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.out
+*.mod
+
+# CUDA / CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+*.ninja
+.ninja_*
+
+# IDE / editor
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+*.swp
+
+# Compiled python
+__pycache__/
+*.py[cod]
+
+# Misc
+*.log
+.DS_Store
+# Windows zone identifiers
+*Zone.Identifier
